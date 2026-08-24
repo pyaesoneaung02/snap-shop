@@ -1,0 +1,12 @@
+npx drizzle-kit push
+
+npm run db:generate
+npm run db:push
+
+link 
+=======
+https://console.neon.tech/app/projects/old-smoke-39852906?branchId=br-polished-rice-apq99mgi&database=neondb
+
+https://orm.drizzle.team/docs/drizzle-config-file#drizzle-kit-configuration-file
+
+https://authjs.dev/
